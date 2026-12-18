@@ -141,3 +141,22 @@ The exported report identifies these unanswered questions:
 ------------------------------------------------------------------------
 
 Built as a decision-intelligence prototype with MongoDB Build Lab.
+
+## 📸 Application Screenshots
+
+### 1. Scenario Studio
+![LIFESIM Scenario Studio](screenshots/studio.png)
+
+### 2. Analytics & Comparisons
+![LIFESIM Analytics](screenshots/analytics.png)
+
+### 3. History & Reports
+![LIFESIM History](screenshots/history.png)
+
+### 4. Smart Agriculture Analysis
+![LIFESIM Agriculture Analysis](screenshots/agriculture-results.png)
+
+## 🚀 Live Demo
+
+[Explore LIFESIM](https://apps.mongodb-build-lab.com/ae/apps/c4684141-2a01-4b27-accb-cab058ac3913/lifesim/)
+
