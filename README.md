@@ -114,7 +114,7 @@ lifesim/
 ├── reports/
 │   └── irrigation-trade-offs-under-a-seasonal-water-constraint.md
 └── screenshots/
-    └── (add application screenshots here)
+
 ```
 
 ## Further inputs needed for a stronger agriculture analysis
